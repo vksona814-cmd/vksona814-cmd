@@ -1,5 +1,6 @@
 # 💫 About Me:
-I am computer science engineering<br>All my projects are available on GitHub<br>reach out to me on vksona814@gmail.com
+💻 Computer Engineering Student<br><br>🚀 All my projects are available on [GitHub](vksona814-cmd)<br><br>📩 Reach out to me at vksona814@gmail.com
+
 
 
 ## 🌐 Socials:
